@@ -25,8 +25,9 @@ App package name: `com.keefee.scoutranger`
   collects some device information to show and measure those ads, as described
   below. Where the law requires it (for example in the EEA, UK and Switzerland),
   the game asks for your consent first.
-- **Purchases** (coin packs and "Remove banner ads") are handled entirely by
-  **Google Play**. We never see your payment details.
+- **Purchases** (coin packs) and the optional **ad-free subscription** (no banner
+  ads, monthly or yearly) are handled entirely by **Google Play**. We never see
+  your payment details.
 
 ## Information stored on your device
 
@@ -34,7 +35,8 @@ The game saves the following in its private app storage on your phone:
 
 - campaign progress: unlocked level, best scores, stars and the current puzzle;
 - your coin balance and the transaction IDs of coin packs you bought (so a
-  purchase is never credited twice), and whether you own "Remove banner ads";
+  purchase is never credited twice), and whether an ad-free subscription is
+  currently active;
 - settings such as music, sound effects and the tile guide;
 - your ad consent choice, saved by Google's consent tool.
 
@@ -72,16 +74,23 @@ treat the use of personal information for personalized advertising as
 "sharing" or a "sale"; where those laws apply, Google's consent tool lets you
 opt out, and you can also turn off ad personalization in your phone's settings.
 
-If you buy **Remove banner ads**, the banner is no longer shown. The optional
-reward video stays available because you choose when to watch it.
+While an **ad-free subscription** is active, the banner is not shown. The
+optional reward video stays available because you choose when to watch it.
 
-## Purchases (Google Play)
+## Purchases and subscriptions (Google Play)
 
-Coin packs and "Remove banner ads" are sold through **Google Play Billing**.
-Google processes the payment under its own terms and privacy policy. The game
-receives only the product you bought and a transaction ID from Google Play,
-which it uses to deliver the purchase and to restore "Remove banner ads" if you
-reinstall. We never receive your name, email address or payment details.
+Coin packs and the ad-free subscription are sold through **Google Play
+Billing**. Google processes the payment under its own terms and privacy policy.
+The game receives only the product you bought and a transaction ID from Google
+Play, which it uses to deliver coin packs and to check whether your ad-free
+subscription is active (also after you reinstall the game). We never receive
+your name, email address or payment details.
+
+The ad-free subscription is available **monthly or yearly**. It **renews
+automatically** at the price shown until you cancel. You can cancel or change it
+at any time in the Google Play Store app under **Payments & subscriptions →
+Subscriptions**, or from **Shop → Manage subscription** in the game. After you
+cancel, banner ads stay off until the end of the period you already paid for.
 
 Purchases are processed with **Unity In-App Purchasing** (Unity Technologies).
 Unity's engine and purchasing services may collect device identifiers and
